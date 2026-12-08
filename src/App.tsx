@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-
+//My name is haider
       <div className="ticks">
         <SignUp />
       </div>
