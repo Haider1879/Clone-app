@@ -1,4 +1,4 @@
-
+//My name is haider
 
 const SignUp: React.FC = () => {
   return (
